@@ -6,7 +6,7 @@ MindEase is a full-stack web app that combines AI conversation with **mood track
 
 > ⚠️ MindEase is a self-help tool and **not** a replacement for professional mental health care. If you are in crisis, call or text **988** (US).
 
----
+--- https://mindease-c25g.onrender.com/app#dashboard
 
 ## Features
 
